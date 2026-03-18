@@ -1,0 +1,13 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain-types/
+deployed.json
+.env
+
+frontend/node_modules/
+frontend/.next/
+frontend/build/
+frontend/.env

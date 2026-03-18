@@ -1,0 +1,16 @@
+{
+  "name": "educhain-web3-marketplace",
+  "version": "1.0.0",
+  "description": "EduChain Web3 Marketplace - Solidity + Hardhat + React + MetaMask",
+  "scripts": {
+    "compile":      "npx hardhat compile",
+    "test":         "npx hardhat test",
+    "node":         "npx hardhat node",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "dotenv": "^16.3.1"
+  }
+}
